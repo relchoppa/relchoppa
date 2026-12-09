@@ -46,6 +46,19 @@ drwxr-xr-x  mikrotik-bruteforce-tools
 - [customized-nested-openstack-using-ansible](https://github.com/relchoppa/customized-nested-openstack-using-ansible): customized, highly available OpenStack deployment with Ansible and Ceph
 - [mikrotik-bruteforce-tools](https://github.com/relchoppa/mikrotik-bruteforce-tools): MikroTik-related tooling for learning purposes
 
+### `$ ls -lt ~/articles`
+
+```console
+-rw-r--r--  observability-openstack-signoz.md
+-rw-r--r--  proxmox-ceph-zfs-cluster.md
+-rw-r--r--  rabbitmq-cluster-baremetal.md
+```
+
+- [End-to-end Observability on OpenStack using Self-Hosted SigNoz](https://medium.com/@farreladityah/end-to-end-observability-on-openstack-using-self-hosted-signoz-01e41997f38c?sharedUserId=farreladityah)
+- [Building a Proxmox Cluster with Ceph and ZFS: Setup, Failover, and Live Migration Benchmark](https://medium.com/@farreladityah/building-a-proxmox-cluster-with-ceph-and-zfs-setup-failover-and-live-migration-benchmark-d8db2ee11950?sharedUserId=farreladityah)
+- [Deploying a Resilient RabbitMQ Cluster on Bare-Metal Ubuntu Nodes](https://medium.com/@farreladityah/deploying-a-resilient-rabbitmq-cluster-on-bare-metal-ubuntu-nodes-39666b07e93a?sharedUserId=farreladityah)
+
+Read more at [medium.com/@farreladityah](https://medium.com/@farreladityah)
 
 ### `$ cat contact.txt`
 
