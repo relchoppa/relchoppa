@@ -1,8 +1,8 @@
 ```console
-relchoppa@infra:~$ whoami
-relchoppa
+rrelchoppa@infra:~$ whoami
+rrelchoppa
 
-relchoppa@infra:~$ cat about.txt
+rrelchoppa@infra:~$ cat about.txt
 Cloud & DevOps enthusiast.
 I like handling infrastructure: setting it up and making sure it works smoothly.
 and making it easier to maintain. Most of my time goes into cloud,
@@ -12,7 +12,7 @@ virtualization, containers, and monitoring.
 ### `$ neofetch --stack`
 
 ```console
-relchoppa@infra
+rrelchoppa@infra
 ---------------
 Role        CloudOps Engineer
 Focus       Cloud Infrasturcture
