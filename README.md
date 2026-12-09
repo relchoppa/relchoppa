@@ -43,7 +43,7 @@ drwxr-xr-x  mikrotik-bruteforce-tools
 ```
 
 - [customized-nested-openstack-using-ansible](https://github.com/relchoppa/customized-nested-openstack-using-ansible): customized, highly available OpenStack deployment with Ansible and Ceph
-- [mikrotik-bruteforce-tools](https://github.com/relchoppa/mikrotik-bruteforce-tools): MikroTik-related tooling (write your own description)
+- [mikrotik-bruteforce-tools](https://github.com/relchoppa/mikrotik-bruteforce-tools): MikroTik-related tooling for learning purposes
 
 ### `$ cat TODO.md`
 
