@@ -39,5 +39,5 @@ A Cloud & DevOps enthusiast who genuinely enjoys managing infrastructure: buildi
 
 ## Contact
 
-- Email: [email@gmail.com](farreladitya375@gmail.com)
-- LinkedIn: [linkedin.com/in/namakamu](https://linkedin.com/in/farreladityah)
+- Email: [farreladitya375@gmail.com](farreladitya375@gmail.com)
+- LinkedIn: [linkedin.com/in/farreladityah](https://linkedin.com/in/farreladityah)
