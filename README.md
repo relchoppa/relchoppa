@@ -21,8 +21,8 @@ A Cloud & DevOps enthusiast who genuinely enjoys managing infrastructure: buildi
 
 ## Projects
 
-- [customized-nested-openstack](https://github.com/USERNAME/openstack-automation-deployment-using-ansible)
-- [mikrotik-bruteforce-tools](https://github.com/USERNAME/mikrotik-bruteforce-toolsmikrotik-bruteforce-tools)
+- [customized-nested-openstack](https://github.com/relchoppa/openstack-automation-deployment-using-ansible)
+- [mikrotik-bruteforce-tools](https://github.com/relchoppa/mikrotik-bruteforce-toolsmikrotik-bruteforce-tools)
 
 ---
 
