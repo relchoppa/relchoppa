@@ -4,8 +4,9 @@ rrelchoppa
 
 rrelchoppa@infra:~$ cat about.txt
 Cloud & DevOps enthusiast.
-I like handling infrastructure: setting it up, making sure it works smoothly, and making it easier to maintain. Most of my time goes into cloud,
-virtualization, containers, and monitoring.
+I like handling infrastructure: setting it up, making sure it works smoothly, and making it easier to maintain.
+
+Most of my time goes into cloud, virtualization, containers, and monitoring.
 ```
 
 ### `$ neofetch --stack`
