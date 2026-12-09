@@ -4,7 +4,7 @@ relchoppa
 
 relchoppa@infra:~$ cat about.txt
 Cloud & DevOps enthusiast.
-I enjoy managing infrastructure: building it, keeping it running,
+I like handling infrastructure: setting it up and making sure it works smoothly.
 and making it easier to maintain. Most of my time goes into cloud,
 virtualization, containers, and monitoring.
 ```
@@ -45,16 +45,6 @@ drwxr-xr-x  mikrotik-bruteforce-tools
 - [customized-nested-openstack-using-ansible](https://github.com/relchoppa/customized-nested-openstack-using-ansible): customized, highly available OpenStack deployment with Ansible and Ceph
 - [mikrotik-bruteforce-tools](https://github.com/relchoppa/mikrotik-bruteforce-tools): MikroTik-related tooling for learning purposes
 
-### `$ cat TODO.md`
-
-```console
-[~] DevOps & CI/CD automation
-[~] Advanced OpenStack
-[~] Advanced Kubernetes, RKE & Helm charts
-[~] Bash & Python scripting for daily automation
-[~] Monitoring & observability
-      -> Grafana, Prometheus, VictoriaMetrics, alerting
-```
 
 ### `$ cat contact.txt`
 
